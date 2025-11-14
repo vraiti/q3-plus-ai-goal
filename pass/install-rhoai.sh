@@ -1,4 +1,5 @@
 #!/bin/bash
+# This script was primarily AI-generated.
 
 set -eu
 

@@ -1,4 +1,5 @@
 #!/bin/bash
+# This script was primarily AI-generated.
 set -eu
 
 IP=$(oc get nodes -o json | jq -r '.items[0].status.addresses[0].address')

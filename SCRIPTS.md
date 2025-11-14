@@ -1,5 +1,7 @@
 # KServe vs Podman Overhead Measurement Scripts
 
+> **Note**: The scripts described in this document were primarily AI-generated.
+
 This document details the Python and Bash scripts used to measure the performance overhead of KServe on Microshift compared to direct Podman deployment for OpenVINO Model Server running ResNet50 inference.
 
 ## Overview

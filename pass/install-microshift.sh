@@ -1,4 +1,5 @@
 #!/bin/bash
+# This script was primarily AI-generated.
 set -exuo pipefail
 
 subscription-manager register --org=11009103 --activationkey=vraiti-generic

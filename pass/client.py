@@ -1,3 +1,4 @@
+# This script was primarily AI-generated.
 import sys
 import requests
 import json

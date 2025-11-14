@@ -1,3 +1,4 @@
+# This script was primarily AI-generated.
 subjects=("airliner" "arctic-fox" "bee" "coco" "golden_retriever" "gorilla" "magnetic_compass" "peacock" "pelican" "snail" "zebra")
 
 echo "${subjects[@]}"
